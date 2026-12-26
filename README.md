@@ -39,12 +39,6 @@ Llevamos sesiones técnicas y habilidades profesionales a centros educativos de 
 
 **[Descubre FP Tour y cómo participar →](https://www.techriders.es/fp-tour)**
 
-### 🧭 Orienta-Tech · No tienes que encontrar el camino a solas
-
-Acompañamos a quienes empiezan a construir su carrera con mentoría, orientación profesional, preparación de entrevistas y desarrollo de habilidades personales.
-
-**[Conoce Orienta-Tech →](https://www.techriders.es/orienta-tech)**
-
 ### 🎤 Charlas, talleres y encuentros · Aprender juntxs
 
 Compartimos experiencias sobre desarrollo, cloud, datos, inteligencia artificial, ciberseguridad y mucho más. Nuestros eventos son una excusa para aprender algo nuevo y conocer a las personas que hay detrás de la tecnología.
