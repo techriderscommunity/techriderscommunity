@@ -22,7 +22,7 @@ Tech Riders nace de la relación con Tajamar y está impulsado por Tajamar Tech,
 ## 🌍 Conecta con la comunidad
 
 - [Web de Tech Riders](https://www.techriders.es/)
-- [Tech Riders en LinkedIn](https://www.linkedin.com/company/techriders)
+- [Tech Riders en LinkedIn](https://es.linkedin.com/showcase/techriders-es/)
 - [Nuestros repositorios](https://github.com/techriderscommunity?tab=repositories)
 
 > El futuro no se espera, se construye. Y es mejor construirlo juntxs.
